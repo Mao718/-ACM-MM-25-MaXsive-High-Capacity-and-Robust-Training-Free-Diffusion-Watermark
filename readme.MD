@@ -2,7 +2,8 @@
 # MaXsive: High-Capacity and Robust Training-Free Generative Image Watermarking in Diffusion Models
 
 **Authors:** Po-Yuan Mao, Cheng-Chang Tsai, Chun-Shien Lu  
-**Paper:** [arXiv:2507.21195](https://arxiv.org/abs/2507.21195)
+**Paper:** [arXiv:2507.21195](https://arxiv.org/abs/2507.21195)  
+**Project Page:** https://mao718.github.io/blog/2025/MaXive/ 
 
 This repository contains the official implementation of MaXsive, a training-free generative image watermarking method for diffusion models.
 
