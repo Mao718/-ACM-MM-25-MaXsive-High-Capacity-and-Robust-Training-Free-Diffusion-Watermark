@@ -78,7 +78,7 @@ python eva_clean.py --root 'root/MaXsive/' --tpr_file 'threshold/MaXsive-cos.pt'
 Evaluate on WAVEs distortions:
 
 ```bash
-python eva_attack.py --root 'root/MaXsive/' --attacked_path 'WAVE_positive_image/' --tpr_file 'threshold/MaXsive-cos.pt' --distortion_list 'WAVEs.json' --filename 'MaXsive_WAVEs_result.txt'
+python eva_attack.py --root 'root/MaXsive/' --attacked_path 'WAVE_positive_image/' --tpr_file 'threshold/MaXsive-cos.pt' --distortion_list 'attack_config/WAVEs.json' --filename 'MaXsive_WAVEs_result.txt'
 ```
 
 ---
